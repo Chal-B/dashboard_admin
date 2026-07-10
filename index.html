@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnThis — Dashboard Admin</title>
+    <meta name="theme-color" content="#039ff4">
+    <link rel="icon" href="images/learnthis.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#contenu-principal" class="lien-evitement">Aller au contenu principal</a>
+
+    <input type="checkbox" id="bascule-sidebar" class="bascule-sidebar sr-only">
+    <input type="checkbox" id="bascule-theme" class="bascule-theme sr-only">
+
+    <aside class="barre-laterale" aria-label="Menu de navigation">
+        <div class="barre-laterale-entete">
+            <span class="logo-icone" aria-hidden="true">
+                <img src="images/learnthis.svg" alt="" width="28" height="28">
+            </span>
+            <span class="logo-texte">Learn<span>This</span></span>
+        </div>
+
+        <nav class="menu-lateral" aria-label="Menu principal">
+            <p class="menu-section">Menu</p>
+            <ul>
+                <li><a href="#"><i class="bi bi-grid-1x2-fill icone-menu" aria-hidden="true"></i> Tableau de bord</a></li>
+                <li><a href="#" class="actif" aria-current="page"><i class="bi bi-file-earmark-bar-graph icone-menu" aria-hidden="true"></i> Rapports</a></li>
+                <li><a href="#"><i class="bi bi-journal-bookmark icone-menu" aria-hidden="true"></i> Cours</a></li>
+                <li><a href="#"><i class="bi bi-people icone-menu" aria-hidden="true"></i> Apprenants</a></li>
+            </ul>
+
+            <p class="menu-section">Pédagogie</p>
+            <ul>
+                <li><a href="#"><i class="bi bi-mortarboard icone-menu" aria-hidden="true"></i> Parcours</a></li>
+                <li><a href="#"><i class="bi bi-clipboard-check icone-menu" aria-hidden="true"></i> Exercices</a></li>
+            </ul>
+
+            <p class="menu-section">Outils</p>
+            <ul>
+                <li><a href="#"><i class="bi bi-gear icone-menu" aria-hidden="true"></i> Paramètres</a></li>
+                <li><a href="#"><i class="bi bi-chat-dots icone-menu" aria-hidden="true"></i> Feedback</a></li>
+                <li><a href="#"><i class="bi bi-question-circle icone-menu" aria-hidden="true"></i> Aide</a></li>
+            </ul>
+        </nav>
+
+        <div class="carte-upgrade">
+            <p>Débloquez plus d'analytics avec LearnThis Pro</p>
+            <a href="#" class="bouton-upgrade">Upgrade 13&nbsp;000 FCFA/mois</a>
+        </div>
+    </aside>
+
+    <label for="bascule-sidebar" class="overlay-sidebar">
+        <span class="sr-only">Fermer le menu</span>
+    </label>
+
+    <div class="principal">
+        <header class="barre-haute">
+            <label for="bascule-sidebar" class="bouton-sidebar">
+                <span class="sr-only">Ouvrir ou fermer le menu</span>
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </label>
+
+            <div class="barre-haute-titre">
+                <h1>Rapport e-learning</h1>
+                <p><time datetime="2026-07-10">Vendredi 10 juillet 2026</time></p>
+            </div>
+
+            <div class="barre-haute-actions">
+                <label for="bascule-theme" class="bouton-icone bouton-theme">
+                    <span class="sr-only">Basculer entre thème sombre et clair</span>
+                    <i class="bi bi-moon-fill icone-theme-sombre" aria-hidden="true"></i>
+                    <i class="bi bi-sun-fill icone-theme-clair" aria-hidden="true"></i>
+                </label>
+                <button type="button" class="bouton-icone" aria-label="Rechercher"><i class="bi bi-search" aria-hidden="true"></i></button>
+                <button type="button" class="bouton-icone bouton-notif" aria-label="Notifications">
+                    <i class="bi bi-bell" aria-hidden="true"></i>
+                    <span class="point-notif" aria-hidden="true"></span>
+                </button>
+                <div class="profil-utilisateur">
+                    <div class="profil-texte">
+                        <span class="profil-nom">MALONGA Saint Chalbhery</span>
+                        <span class="profil-role">Admin LearnThis</span>
+                    </div>
+                    <img
+                        class="profil-avatar"
+                        src="images/photo-profil.png"
+                        alt="Photo de profil de MALONGA Saint Chalbhery"
+                        width="42"
+                        height="42">
+                </div>
+            </div>
+        </header>
+
+        <main class="contenu" id="contenu-principal">
+            <section class="statistiques" aria-label="Statistiques clés">
+                <article class="carte-stat vedette">
+                    <div class="carte-stat-haut">
+                        <span class="carte-stat-icone" aria-hidden="true"><i class="bi bi-cash-coin"></i></span>
+                        <span class="pastille pastille-claire positive">+12%</span>
+                    </div>
+                    <h2>Revenus</h2>
+                    <p class="carte-stat-valeur"><data value="22800000">22&nbsp;800&nbsp;000&nbsp;FCFA</data></p>
+                    <span class="carte-stat-sous-texte">vs mois dernier</span>
+                </article>
+
+                <article class="carte-stat">
+                    <div class="carte-stat-haut">
+                        <span class="carte-stat-icone" aria-hidden="true"><i class="bi bi-people"></i></span>
+                        <span class="pastille negative">-2,08%</span>
+                    </div>
+                    <h2>Apprenants</h2>
+                    <p class="carte-stat-valeur"><data value="1234">1&nbsp;234</data></p>
+                    <span class="carte-stat-sous-texte">Apprenants actifs</span>
+                </article>
+
+                <article class="carte-stat">
+                    <div class="carte-stat-haut">
+                        <span class="carte-stat-icone" aria-hidden="true"><i class="bi bi-journal-check"></i></span>
+                        <span class="pastille positive">+12,4%</span>
+                    </div>
+                    <h2>Inscriptions</h2>
+                    <p class="carte-stat-valeur"><data value="456">456</data></p>
+                    <span class="carte-stat-sous-texte">Inscriptions ce mois</span>
+                </article>
+
+                <article class="carte-stat">
+                    <div class="carte-stat-haut">
+                        <span class="carte-stat-icone" aria-hidden="true"><i class="bi bi-graph-up-arrow"></i></span>
+                        <span class="pastille positive">+23%</span>
+                    </div>
+                    <h2>Croissance</h2>
+                    <p class="carte-stat-valeur"><data value="23">+23%</data></p>
+                    <span class="carte-stat-sous-texte">Objectif atteint</span>
+                </article>
+            </section>
+
+            <section class="grille-graphiques" aria-label="Graphiques">
+                <article class="carte-graphique carte-large">
+                    <div class="carte-graphique-entete">
+                        <h2>Activité des apprenants</h2>
+                        <select class="selecteur" aria-label="Période">
+                            <option>Cette année</option>
+                            <option>Ce mois</option>
+                        </select>
+                    </div>
+                    <div class="graphique-barres" role="img" aria-label="Graphique en barres de l'activité mensuelle">
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 55%"></div>
+                            <div class="barre barre-bleue" style="--h: 45%"></div>
+                            <span class="mois">Jan</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 70%"></div>
+                            <div class="barre barre-bleue" style="--h: 60%"></div>
+                            <span class="mois">Fév</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 50%"></div>
+                            <div class="barre barre-bleue" style="--h: 40%"></div>
+                            <span class="mois">Mar</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 85%"></div>
+                            <div class="barre barre-bleue" style="--h: 75%"></div>
+                            <span class="mois">Avr</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 65%"></div>
+                            <div class="barre barre-bleue" style="--h: 55%"></div>
+                            <span class="mois">Mai</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 90%"></div>
+                            <div class="barre barre-bleue" style="--h: 80%"></div>
+                            <span class="mois">Juin</span>
+                        </div>
+                        <div class="groupe-barres">
+                            <div class="barre barre-grise" style="--h: 75%"></div>
+                            <div class="barre barre-bleue" style="--h: 65%"></div>
+                            <span class="mois">Juil</span>
+                        </div>
+                    </div>
+                    <div class="legende-graphique">
+                        <span><span class="point-legende gris" aria-hidden="true"></span> Leçons vues</span>
+                        <span><span class="point-legende bleu" aria-hidden="true"></span> Inscriptions</span>
+                    </div>
+
+                    <div class="cours-recents">
+                        <div class="cours-recents-entete">
+                            <h3>Cours récents</h3>
+                            <p>Clique sur les pastilles pour changer de cours</p>
+                        </div>
+
+                        <div class="carrousel" role="region" aria-roledescription="carrousel" aria-label="Cours récents">
+                            <input type="radio" name="cours-slide" id="cours-1" class="carrousel-radio" checked>
+                            <input type="radio" name="cours-slide" id="cours-2" class="carrousel-radio">
+                            <input type="radio" name="cours-slide" id="cours-3" class="carrousel-radio">
+
+                            <div class="carrousel-fenetre">
+                                <div class="carrousel-piste">
+                                    <figure class="carrousel-slide">
+                                        <img src="images/cours-javascript.png" alt="Cours JavaScript — Programming Language" width="640" height="360" loading="lazy">
+                                        <figcaption>
+                                            <strong>JavaScript</strong>
+                                            <span>Programming Language</span>
+                                        </figcaption>
+                                    </figure>
+                                    <figure class="carrousel-slide">
+                                        <img src="images/cours-html.png" alt="Cours HTML5" width="640" height="360" loading="lazy">
+                                        <figcaption>
+                                            <strong>HTML5</strong>
+                                            <span>Structure du web</span>
+                                        </figcaption>
+                                    </figure>
+                                    <figure class="carrousel-slide">
+                                        <img src="images/cours-react.png" alt="Cours React" width="640" height="360" loading="lazy">
+                                        <figcaption>
+                                            <strong>React</strong>
+                                            <span>Bibliothèque UI</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+
+                            <div class="carrousel-commandes">
+                                <label for="cours-1" class="carrousel-point" title="JavaScript"><span class="sr-only">JavaScript</span></label>
+                                <label for="cours-2" class="carrousel-point" title="HTML5"><span class="sr-only">HTML5</span></label>
+                                <label for="cours-3" class="carrousel-point" title="React"><span class="sr-only">React</span></label>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="colonne-droite">
+                    <article class="carte-graphique">
+                        <h2>Statistiques cours</h2>
+                        <div class="contenu-anneau">
+                            <div class="anneau-donut" role="img" aria-label="Graphique en anneau des ventes de cours">
+                                <div class="anneau-centre">
+                                    <strong>9&nbsp;829</strong>
+                                    <span>Cours suivis</span>
+                                </div>
+                            </div>
+                            <ul class="liste-produits">
+                                <li>
+                                    <span class="nom-produit"><i class="bi bi-filetype-html icone-liste" aria-hidden="true"></i> HTML / CSS</span>
+                                    <span class="valeur-produit">2&nbsp;025&nbsp;000&nbsp;FCFA <small class="pastille positive">+2,5%</small></span>
+                                </li>
+                                <li>
+                                    <span class="nom-produit"><i class="bi bi-filetype-js icone-liste" aria-hidden="true"></i> JavaScript</span>
+                                    <span class="valeur-produit">1&nbsp;540&nbsp;000&nbsp;FCFA <small class="pastille negative">-1,2%</small></span>
+                                </li>
+                                <li>
+                                    <span class="nom-produit"><i class="bi bi-code-slash icone-liste" aria-hidden="true"></i> React</span>
+                                    <span class="valeur-produit">1&nbsp;430&nbsp;000&nbsp;FCFA <small class="pastille positive">+3,8%</small></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="carte-graphique">
+                        <h2>Croissance apprenants</h2>
+                        <div class="contenu-bulles">
+                            <div class="zone-bulles" role="img" aria-label="Graphique à bulles de croissance">
+                                <span class="bulle" style="--s: 50px; --x: 20%; --y: 30%"></span>
+                                <span class="bulle" style="--s: 70px; --x: 55%; --y: 50%"></span>
+                                <span class="bulle" style="--s: 40px; --x: 75%; --y: 25%"></span>
+                                <span class="bulle bulle-forte" style="--s: 90px; --x: 35%; --y: 60%"></span>
+                            </div>
+                            <ul class="liste-pays">
+                                <li>
+                                    <span><i class="bi bi-flag-fill icone-liste" aria-hidden="true"></i>Brazzaville</span>
+                                    <div class="barre-progression"><span style="--w: 85%"></span></div>
+                                </li>
+                                <li>
+                                    <span><i class="bi bi-flag-fill icone-liste" aria-hidden="true"></i>Pointe-Noire</span>
+                                    <div class="barre-progression"><span style="--w: 65%"></span></div>
+                                </li>
+                                <li>
+                                    <span><i class="bi bi-flag-fill icone-liste" aria-hidden="true"></i>Dolisie</span>
+                                    <div class="barre-progression"><span style="--w: 50%"></span></div>
+                                </li>
+                                <li>
+                                    <span><i class="bi bi-flag-fill icone-liste" aria-hidden="true"></i>Ouesso</span>
+                                    <div class="barre-progression"><span style="--w: 40%"></span></div>
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="tableau-donnees" aria-label="Dernières inscriptions">
+                <div class="tableau-entete">
+                    <h2>Dernières inscriptions</h2>
+                    <a href="#" class="lien-voir-tout">Voir tout</a>
+                </div>
+                <div class="tableau-conteneur">
+                    <table>
+                        <caption class="sr-only">Liste des cinq dernières inscriptions LearnThis</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Apprenant</th>
+                                <th scope="col">Cours</th>
+                                <th scope="col">Montant</th>
+                                <th scope="col">Statut</th>
+                                <th scope="col">Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#1042</td>
+                                <td>Jean Mabiala</td>
+                                <td>
+                                    <span class="cours-cellule">
+                                        <img src="icones/html5.svg" alt="" width="20" height="20">
+                                        <img src="icones/css.svg" alt="" width="20" height="20">
+                                        Formation HTML/CSS
+                                    </span>
+                                </td>
+                                <td>45&nbsp;000&nbsp;FCFA</td>
+                                <td><span class="badge badge-succes">Payé</span></td>
+                                <td><time datetime="2026-07-09">09/07/2026</time></td>
+                            </tr>
+                            <tr>
+                                <td>#1041</td>
+                                <td>Grace Nzouba</td>
+                                <td>
+                                    <span class="cours-cellule">
+                                        <img src="icones/service-certificates.svg" alt="" width="20" height="20">
+                                        Pack Fullstack
+                                    </span>
+                                </td>
+                                <td>150&nbsp;000&nbsp;FCFA</td>
+                                <td><span class="badge badge-attente">En attente</span></td>
+                                <td><time datetime="2026-07-08">08/07/2026</time></td>
+                            </tr>
+                            <tr>
+                                <td>#1040</td>
+                                <td>Paul Okemba</td>
+                                <td>
+                                    <span class="cours-cellule">
+                                        <img src="icones/git.svg" alt="" width="20" height="20">
+                                        Formation Git
+                                    </span>
+                                </td>
+                                <td>25&nbsp;000&nbsp;FCFA</td>
+                                <td><span class="badge badge-succes">Payé</span></td>
+                                <td><time datetime="2026-07-08">08/07/2026</time></td>
+                            </tr>
+                            <tr>
+                                <td>#1039</td>
+                                <td>Sarah Moukoko</td>
+                                <td>
+                                    <span class="cours-cellule">
+                                        <img src="icones/javascript.svg" alt="" width="20" height="20">
+                                        Formation JavaScript
+                                    </span>
+                                </td>
+                                <td>55&nbsp;000&nbsp;FCFA</td>
+                                <td><span class="badge badge-annule">Annulé</span></td>
+                                <td><time datetime="2026-07-07">07/07/2026</time></td>
+                            </tr>
+                            <tr>
+                                <td>#1038</td>
+                                <td>David Tsiba</td>
+                                <td>
+                                    <span class="cours-cellule">
+                                        <img src="icones/react.svg" alt="" width="20" height="20">
+                                        Formation React
+                                    </span>
+                                </td>
+                                <td>65&nbsp;000&nbsp;FCFA</td>
+                                <td><span class="badge badge-succes">Payé</span></td>
+                                <td><time datetime="2026-07-07">07/07/2026</time></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pied-page">
+            <p>© 2026 LearnThis — Dashboard Admin. Tous droits réservés.</p>
+        </footer>
+    </div>
+</body>
+</html>
